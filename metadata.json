@@ -1,0 +1,6 @@
+{
+  "name": "水質汚濁シミュレーター",
+  "description": "流出する化学物質を選び、水との混合・環境中の移動経路・生物濃縮・浄水処理・人体への健康影響を視覚的にシミュレーションする学習アプリです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
